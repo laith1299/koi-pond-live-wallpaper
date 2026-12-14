@@ -1,0 +1,21 @@
+# Normalize text files while preserving Windows script compatibility
+* text=auto
+*.cs text eol=crlf
+*.ps1 text eol=crlf
+*.manifest text eol=crlf
+*.js text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+
+# Binary assets
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.webp binary
+*.ico binary
+*.exe binary
+*.dll binary
+*.zip binary

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Koi Pond Live Wallpaper</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #041316;
+      cursor: default;
+    }
+    #pondCanvas {
+      display: block;
+      width: 100vw;
+      height: 100vh;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="pondCanvas"></canvas>
+
+  <script src="js/koi-textures.js"></script>
+  <script src="js/mouse-interaction.js"></script>
+  <script src="js/koi-system.js"></script>
+  <script src="js/water-renderer.js"></script>
+  <script src="js/engine.js"></script>
+</body>
+</html>

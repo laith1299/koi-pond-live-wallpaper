@@ -1,0 +1,23 @@
+# Build outputs & downloaded SDK packages (restored automatically by build.ps1)
+dist/
+obj/
+lib/
+
+# Test screenshots & temporary artifacts
+tests/artifacts/
+
+# User-imported custom backgrounds (keep directory tracked via .gitkeep)
+backgrounds/custom/*
+!backgrounds/custom/.gitkeep
+
+# IDE & OS clutter
+.vs/
+.vscode/
+*.user
+*.suo
+*.cache
+*.log
+*.tmp
+Thumbs.db
+Desktop.ini
+.DS_Store

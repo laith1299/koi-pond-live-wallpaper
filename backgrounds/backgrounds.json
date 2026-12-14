@@ -1,0 +1,29 @@
+{
+  "backgrounds": [
+    {
+      "file": "obsidian_emerald_depths.jpg",
+      "name": "Obsidian Emerald Depths",
+      "description": "Deep obsidian and dark emerald-teal submerged basalt pond bed."
+    },
+    {
+      "file": "jade_moss_sanctuary.jpg",
+      "name": "Jade Moss Sanctuary",
+      "description": "Rich turquoise-jade and deep sapphire stone floor with velvety aquatic moss."
+    },
+    {
+      "file": "kyoto_zen_pebbles.jpg",
+      "name": "Kyoto Zen Pebbles",
+      "description": "Smooth dark slate river pebbles with sunken autumn maple leaves."
+    },
+    {
+      "file": "midnight_slate_lagoon.jpg",
+      "name": "Midnight Slate Lagoon",
+      "description": "Tranquil midnight-blue and charcoal layered slate pond bedrock."
+    },
+    {
+      "file": "golden_dusk_garden.jpg",
+      "name": "Golden Dusk Garden",
+      "description": "Deep bronze-teal river stones with warm amber-olive mossy rock ledges."
+    }
+  ]
+}
